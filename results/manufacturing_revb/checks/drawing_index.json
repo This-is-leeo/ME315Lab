@@ -1,0 +1,72 @@
+[
+  {
+    "sheet": 1,
+    "title": "ASSEMBLY AND FABRICATION INDEX",
+    "part": "ME315-REV-B"
+  },
+  {
+    "sheet": 2,
+    "title": "LOWER HEATED ALUMINUM BLOCK",
+    "part": "M01 - LOWER HEATER BLOCK"
+  },
+  {
+    "sheet": 3,
+    "title": "UPPER ALUMINUM BLOCK",
+    "part": "M02 - UPPER BLOCK"
+  },
+  {
+    "sheet": 4,
+    "title": "COMMON SPECIMEN PIN / ALL THREE MATERIALS",
+    "part": "M03 - SPECIMEN PIN"
+  },
+  {
+    "sheet": 5,
+    "title": "LEFT PATTERNED SIDE PLATE",
+    "part": "L01 - LEFT PATTERNED SIDE PLATE"
+  },
+  {
+    "sheet": 6,
+    "title": "RIGHT PATTERNED SIDE PLATE",
+    "part": "L02 - RIGHT PATTERNED SIDE PLATE"
+  },
+  {
+    "sheet": 7,
+    "title": "FRONT WINDOW FRAME",
+    "part": "L03 - FRONT WINDOW FRAME"
+  },
+  {
+    "sheet": 8,
+    "title": "REAR WINDOW FRAME",
+    "part": "L04 - REAR WINDOW FRAME"
+  },
+  {
+    "sheet": 9,
+    "title": "LOAD CELL MOUNTING PLATE",
+    "part": "L05 - LOAD CELL MOUNTING PLATE"
+  },
+  {
+    "sheet": 10,
+    "title": "SLIDING PRESS PLATE",
+    "part": "L06 - SLIDING PRESS PLATE"
+  },
+  {
+    "sheet": 11,
+    "title": "BOTTOM MOUNTING PLATE",
+    "part": "L07 - BOTTOM MOUNTING PLATE"
+  },
+  {
+    "sheet": 12,
+    "title": "GUIDE SPACING SHIM",
+    "part": "L08 - GUIDE SPACING SHIM"
+  },
+  {
+    "sheet": 13,
+    "title": "PRINTED BLOCK GUIDES / DATUM AND HOLE LOCATIONS",
+    "part": "J1-J5 - BLOCK SPOTTING CAPS"
+  },
+  {
+    "sheet": 14,
+    "title": "PRINTED PIN THERMOCOUPLE GUIDE / ASSEMBLY",
+    "part": "J6 + J7 - PIN TC GUIDE"
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "thread_features": [
+    "Lower heated aluminum block / M3x0.5 tap drill - 8 mm",
+    "Lower heated aluminum block / M3x0.5 tap drill - 8 mm (1)",
+    "Lower heated aluminum block / M3x0.5 tap drill - 8 mm (2)",
+    "Lower heated aluminum block / M3x0.5 tap drill - 8 mm (3)",
+    "Upper aluminum block / M3x0.5 top plate mounting tap drill",
+    "Upper aluminum block / M3x0.5 top plate mounting tap drill (1)",
+    "Upper aluminum block / M3x0.5 top plate mounting tap drill (2)",
+    "Upper aluminum block / M3x0.5 top plate mounting tap drill (3)"
+  ],
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Upper aluminum block",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Load-cell mounting plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Existing load cell - original geometry",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Left pocketed guide - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Right pocketed guide - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "L guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "L guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "R guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "R guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Sliding press plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1
+    },
+    {
+      "name": "Heater cartridge - 6 x 20 mm - 12V 40W",
+      "visible": true,
+      "bodies": 3
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1
+    }
+  ],
+  "interferences": [],
+  "step_success": true,
+  "step_bytes": 239601,
+  "f3d_success": true,
+  "preview_saved": true,
+  "slider_joint": "Z axis, +/- 6 mm travel; downward travel assumes pin deformation, not modeled",
+  "appearance_properties": [
+    [
+      "interior_model",
+      "adsk::core::IntegerProperty"
+    ],
+    [
+      "metal_f0",
+      "adsk::core::ColorProperty"
+    ],
+    [
+      "metal_f0_colorspace",
+      "adsk::core::ChoiceProperty"
+    ],
+    [
+      "metal_f0_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_albedo",
+      "adsk::core::ColorProperty"
+    ],
+    [
+      "surface_albedo_colorspace",
+      "adsk::core::ChoiceProperty"
+    ],
+    [
+      "surface_albedo_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_anisotropy",
+      "adsk::core::FloatProperty"
+    ],
+    [
+      "surface_anisotropy_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_cutout",
+      "adsk::core::AppearanceTextureProperty"
+    ],
+    [
+      "surface_cutout_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_ndf_type",
+      "adsk::core::ChoiceProperty"
+    ],
+    [
+      "surface_normal",
+      "adsk::core::AppearanceTextureProperty"
+    ],
+    [
+      "surface_normal_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_rotation",
+      "adsk::core::FloatProperty"
+    ],
+    [
+      "surface_rotation_urn",
+      "adsk::core::StringProperty"
+    ],
+    [
+      "surface_roughness",
+      "adsk::core::FloatProperty"
+    ],
+    [
+      "surface_roughness_urn",
+      "adsk::core::StringProperty"
+    ]
+  ]
+}

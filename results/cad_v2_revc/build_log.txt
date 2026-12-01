@@ -1,0 +1,5 @@
+BEGIN_REV_C_CAD_ONLY
+Blocks built with flat 5-16 seats
+Both load-cell mounting patterns included
+Thin sheets, retained hexagons and narrow windows complete
+REV_C_GEOMETRY_COMPLETE

@@ -1,0 +1,41 @@
+BEGIN V2
+Traceback (most recent call last):
+  File "build_v2.py", line 311, in <module>
+  File "build_v2.py", line 124, in do_build
+AttributeError: 'NoneType' object has no attribute 'parentFolder'
+
+BEGIN V2
+Traceback (most recent call last):
+  File "build_v2.py", line 312, in <module>
+  File "build_v2.py", line 127, in do_build
+StopIteration
+
+BEGIN V2
+Traceback (most recent call last):
+  File "build_v2.py", line 313, in <module>
+  File "build_v2.py", line 142, in do_build
+  File "C:\Users/leeoy/appdata/local/autodesk/webdeploy/production/736d2b4c5e6b95e77c11721da222cf21c6a1fc1f/Api/Python/packages\adsk\fusion.py", line 14827, in _set_name
+    return _fusion.BaseComponent__set_name(self, value)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : root component name cannot be changed
+
+BEGIN V2
+Pin seat and heater clearance: 1.83653600841407 mm
+Traceback (most recent call last):
+  File "build_v2.py", line 313, in <module>
+  File "build_v2.py", line 158, in do_build
+  File "build_v2.py", line 78, in bore
+  File "build_v2.py", line 69, in extrude
+  File "C:\Users/leeoy/appdata/local/autodesk/webdeploy/production/736d2b4c5e6b95e77c11721da222cf21c6a1fc1f/Api/Python/packages\adsk\fusion.py", line 35578, in add
+    return _fusion.ExtrudeFeatures_add(self, input)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : No target body found to cut or intersect!
+
+BEGIN V2
+Pin seat and heater clearance: 1.83653600841407 mm
+Blocks complete
+Specimens complete
+Pocketed guides complete
+Heater complete
+Saved new V2 in original project
+V2_BUILD_COMPLETE

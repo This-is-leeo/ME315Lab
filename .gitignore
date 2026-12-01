@@ -1,0 +1,14 @@
+# Local editor settings and PlatformIO builds
+.vscode/
+**/.pio/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

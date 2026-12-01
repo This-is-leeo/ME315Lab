@@ -1,0 +1,521 @@
+{
+  "document": "ME315 Contact Rig V2 Rev C",
+  "hybrid": true,
+  "components": 45,
+  "root_bodies": 0,
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 10137.813109546532
+    },
+    {
+      "name": "Upper aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 10806.15511509439
+    },
+    {
+      "name": "Lower brass specimen - nominal 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    },
+    {
+      "name": "Upper brass specimen - nominal 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    },
+    {
+      "name": "Load-cell mounting plate - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 1539.2522662964723
+    },
+    {
+      "name": "Existing load cell - upper taps represented",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 8765.293582842436
+    },
+    {
+      "name": "Left hexagonal side plate - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 3804.9622187088216
+    },
+    {
+      "name": "Right hexagonal side plate - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 3804.962218708822
+    },
+    {
+      "name": "Front narrowed window frame - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 6331.351937417644
+    },
+    {
+      "name": "Rear narrowed window frame - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 6445.651937417644
+    },
+    {
+      "name": "L side spacing sleeve -6 - 7.5 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 710.9227825533158
+    },
+    {
+      "name": "L side spacing sleeve 6 - 7.5 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 710.9227825533158
+    },
+    {
+      "name": "R side spacing sleeve -6 - 7.5 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 710.9227825533158
+    },
+    {
+      "name": "R side spacing sleeve 6 - 7.5 mm",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 710.9227825533158
+    },
+    {
+      "name": "Sliding press plate - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 2043.9946446502763
+    },
+    {
+      "name": "Bottom mounting plate - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 6611.8370166026725
+    },
+    {
+      "name": "Original heater cartridge and leads",
+      "visible": true,
+      "bodies": 3,
+      "volume_mm3": 664.4468462342699
+    },
+    {
+      "name": "L front 22 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.1287857570755
+    },
+    {
+      "name": "L front 22 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109377
+    },
+    {
+      "name": "L front 22 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "L front 104.2 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.1287857570755
+    },
+    {
+      "name": "L front 104.2 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109385
+    },
+    {
+      "name": "L front 104.2 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "L rear 22 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.1287857570755
+    },
+    {
+      "name": "L rear 22 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109377
+    },
+    {
+      "name": "L rear 22 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "L rear 104.2 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.1287857570755
+    },
+    {
+      "name": "L rear 104.2 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109385
+    },
+    {
+      "name": "L rear 104.2 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "R front 22 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.12878575707552
+    },
+    {
+      "name": "R front 22 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109373
+    },
+    {
+      "name": "R front 22 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "R front 104.2 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.12878575707552
+    },
+    {
+      "name": "R front 104.2 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109381
+    },
+    {
+      "name": "R front 104.2 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "R rear 22 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.12878575707552
+    },
+    {
+      "name": "R rear 22 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109373
+    },
+    {
+      "name": "R rear 22 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "R rear 104.2 corner washer - 1-16 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 165.12878575707552
+    },
+    {
+      "name": "R rear 104.2 M3 nut reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 43.57149905109381
+    },
+    {
+      "name": "R rear 104.2 M3x10 screw reference",
+      "visible": true,
+      "bodies": 1,
+      "volume_mm3": 141.96071803409478
+    },
+    {
+      "name": "Lower steel specimen - nominal 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    },
+    {
+      "name": "Upper steel specimen - nominal 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    },
+    {
+      "name": "Lower aluminum specimen - nominal 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    },
+    {
+      "name": "Upper aluminum specimen - nominal 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "volume_mm3": 1061.5540569822147
+    }
+  ],
+  "sheets": [
+    {
+      "name": "Load-cell mounting plate - 1-16 aluminum",
+      "thickness_mm": 1.5875,
+      "dimensions_mm": [
+        30.920508075688772,
+        33.6,
+        1.5875
+      ]
+    },
+    {
+      "name": "Left hexagonal side plate - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        1.5874999999999995,
+        33.65,
+        114.5
+      ]
+    },
+    {
+      "name": "Right hexagonal side plate - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        1.5874999999999995,
+        33.65,
+        114.5
+      ]
+    },
+    {
+      "name": "Front narrowed window frame - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        53.4,
+        1.5874999999999995,
+        114.5
+      ]
+    },
+    {
+      "name": "Rear narrowed window frame - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        53.4,
+        1.5874999999999995,
+        114.5
+      ]
+    },
+    {
+      "name": "Sliding press plate - 1-16 aluminum",
+      "thickness_mm": 1.5875,
+      "dimensions_mm": [
+        52.0,
+        33.6,
+        1.5875
+      ]
+    },
+    {
+      "name": "Bottom mounting plate - 1-16 aluminum",
+      "thickness_mm": 1.5875,
+      "dimensions_mm": [
+        65.4,
+        65.4,
+        1.5875
+      ]
+    },
+    {
+      "name": "L front 22 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        12.000000000000002
+      ]
+    },
+    {
+      "name": "L front 104.2 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        11.999999999999993
+      ]
+    },
+    {
+      "name": "L rear 22 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        12.000000000000002
+      ]
+    },
+    {
+      "name": "L rear 104.2 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        11.999999999999993
+      ]
+    },
+    {
+      "name": "R front 22 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        12.000000000000002
+      ]
+    },
+    {
+      "name": "R front 104.2 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        11.999999999999993
+      ]
+    },
+    {
+      "name": "R rear 22 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        12.000000000000002
+      ]
+    },
+    {
+      "name": "R rear 104.2 corner washer - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995,
+      "dimensions_mm": [
+        12.000000000000002,
+        1.5874999999999995,
+        11.999999999999993
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "name": "Lower brass specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    },
+    {
+      "name": "Upper brass specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    },
+    {
+      "name": "Lower steel specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    },
+    {
+      "name": "Upper steel specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    },
+    {
+      "name": "Lower aluminum specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    },
+    {
+      "name": "Upper aluminum specimen - nominal 8 mm",
+      "exposure_mm": 15,
+      "tc_from_contact_mm": [
+        3,
+        8
+      ],
+      "shank_diameter_reference_mm": 7.9375,
+      "fit_tolerance_specified": false,
+      "flat_end": true
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Lower heated aluminum block",
+      "seat_mm": 7.9375,
+      "seat_depth_mm": 6.5,
+      "flat_bottom": true
+    },
+    {
+      "name": "Upper aluminum block",
+      "seat_mm": 7.9375,
+      "seat_depth_mm": 6.5,
+      "flat_bottom": true
+    }
+  ],
+  "views": [
+    "RevC_Isometric.png",
+    "RevC_Front.png",
+    "RevC_Top.png"
+  ],
+  "drawings_updated": false,
+  "dxf_updated": false,
+  "upper_load_cell_M3_centers_mm": [
+    [
+      0.0,
+      -10.0
+    ],
+    [
+      8.66025,
+      5.0
+    ],
+    [
+      -8.66025,
+      5.0
+    ]
+  ],
+  "interferences": [],
+  "step_success": true,
+  "fusion_success": true
+}

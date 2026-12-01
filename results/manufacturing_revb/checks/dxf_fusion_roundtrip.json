@@ -1,0 +1,114 @@
+[
+  {
+    "file": "Left_patterned_side_plate_IN.dxf",
+    "native_display_bbox_mm": [
+      106.02000381469725,
+      32.020000476837154
+    ],
+    "expected_mm": [
+      106.00000000000001,
+      31.999999999999996
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Right_patterned_side_plate_IN.dxf",
+    "native_display_bbox_mm": [
+      106.02000381469725,
+      32.020000476837154
+    ],
+    "expected_mm": [
+      106.00000000000001,
+      31.999999999999996
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Front_window_frame_IN.dxf",
+    "native_display_bbox_mm": [
+      40.019999999999996,
+      106.02000381469725
+    ],
+    "expected_mm": [
+      40.0,
+      106.00000000000001
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Rear_window_frame_IN.dxf",
+    "native_display_bbox_mm": [
+      40.019999999999996,
+      106.02000381469725
+    ],
+    "expected_mm": [
+      40.0,
+      106.00000000000001
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Load_cell_mounting_plate_IN.dxf",
+    "native_display_bbox_mm": [
+      25.419999999999998,
+      25.419999999999998
+    ],
+    "expected_mm": [
+      25.4,
+      25.4
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Sliding_press_plate_IN.dxf",
+    "native_display_bbox_mm": [
+      34.369999999989595,
+      25.419999999999998
+    ],
+    "expected_mm": [
+      34.35,
+      25.4
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Bottom_mounting_plate_IN.dxf",
+    "native_display_bbox_mm": [
+      65.41999999984,
+      65.41999999984
+    ],
+    "expected_mm": [
+      65.4,
+      65.4
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  },
+  {
+    "file": "Guide_spacing_shim_IN.dxf",
+    "native_display_bbox_mm": [
+      6.020000119197291,
+      6.019999999976001
+    ],
+    "expected_mm": [
+      6.0,
+      6.0
+    ],
+    "display_bbox_allowance_mm": 0.025,
+    "units_correct": true,
+    "closed_contours": "independently verified from DXF coordinate loops"
+  }
+]

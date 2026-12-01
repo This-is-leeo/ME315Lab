@@ -1,0 +1,7 @@
+BEGIN REV B - steps 1 through 3 only; no drilling jigs
+Blocks retained
+15 mm exposed pins; thermocouples at 3 and 8 mm
+Sturdier patterned side plates complete
+Open front and rear frame plates complete
+Hybrid components and sliding assembly complete
+REV_B_COMPLETE

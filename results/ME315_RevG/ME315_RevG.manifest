@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "ME315",
+  "description": {"": "Build Rev G from its bundled Rev F source and check the complete assembly before CAD export."},
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

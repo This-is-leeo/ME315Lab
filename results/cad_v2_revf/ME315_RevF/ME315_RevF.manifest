@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "ME315",
+  "description": "Build a new Rev F from the bundled Rev E: flipped loose load cell and rectangular tabbed plates.",
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac"
+}

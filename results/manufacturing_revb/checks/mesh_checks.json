@@ -1,0 +1,86 @@
+[
+  {
+    "file": "J1_Pin_Seat_Guide.stl",
+    "triangles": 578,
+    "dimensions_mm": [
+      33.70000076293945,
+      33.70000076293945,
+      20.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 14330.626408749911,
+    "through_hole_topology": 1.0
+  },
+  {
+    "file": "J2_Four_M3_Holes_Guide.stl",
+    "triangles": 1688,
+    "dimensions_mm": [
+      33.70000076293945,
+      33.70000076293945,
+      20.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 14575.165996450427,
+    "through_hole_topology": 4.0
+  },
+  {
+    "file": "J3_Load_Cell_Relief_Guide.stl",
+    "triangles": 1420,
+    "dimensions_mm": [
+      33.70000076293945,
+      33.70000076293945,
+      20.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 14080.077147494338,
+    "through_hole_topology": 3.0
+  },
+  {
+    "file": "J4_Heater_Bore_Guide.stl",
+    "triangles": 530,
+    "dimensions_mm": [
+      33.70000076293945,
+      26.079999923706055,
+      20.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 11726.857343169764,
+    "through_hole_topology": 1.0
+  },
+  {
+    "file": "J5_Side_M3_Holes_Guide.stl",
+    "triangles": 912,
+    "dimensions_mm": [
+      33.70000076293945,
+      26.079999923706055,
+      20.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 11880.645916562115,
+    "through_hole_topology": 2.0
+  },
+  {
+    "file": "J6_Pin_TC_V_Block.stl",
+    "triangles": 1728,
+    "dimensions_mm": [
+      28.0,
+      32.0,
+      15.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 8179.288024741011,
+    "through_hole_topology": 0.0
+  },
+  {
+    "file": "J7_Pin_TC_Guide_Cover.stl",
+    "triangles": 3186,
+    "dimensions_mm": [
+      28.0,
+      28.0,
+      10.0
+    ],
+    "watertight_manifold": true,
+    "volume_mm3": 5628.803880683341,
+    "through_hole_topology": 7.0
+  }
+]

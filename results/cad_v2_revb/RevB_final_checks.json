@@ -1,0 +1,278 @@
+{
+  "name": "ME315 Contact Rig V2 Rev B",
+  "hybrid": true,
+  "drill_jigs_created": false,
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 10087.60127215562
+    },
+    {
+      "name": "Upper aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 10725.803588064058
+    },
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    },
+    {
+      "name": "Load-cell mounting plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1815.1734143454394
+    },
+    {
+      "name": "Existing load cell - original geometry",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 8850.116584489362
+    },
+    {
+      "name": "L guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "L guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "R guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "R guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "Sliding press plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 2332.5454999999997
+    },
+    {
+      "name": "Heater cartridge - 6 x 20 mm - 12V 40W",
+      "visible": true,
+      "bodies": 3,
+      "valid": true,
+      "volume_mm3": 664.4468462342699
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    },
+    {
+      "name": "Bottom mounting plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 13092.69553769003
+    },
+    {
+      "name": "Left patterned side plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 6570.1595624176525
+    },
+    {
+      "name": "Right patterned side plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 6570.1595624176525
+    },
+    {
+      "name": "Front window frame - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 6167.00312483529
+    },
+    {
+      "name": "Rear window frame - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 6395.603124835288
+    }
+  ],
+  "specimens": [
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "exposed_mm": 15.0,
+      "tc_local_z_mm": [
+        7.0,
+        12.0
+      ],
+      "tc_from_contact_mm": [
+        3.0,
+        8.0
+      ]
+    }
+  ],
+  "exports": {
+    "ME315_Contact_Rig_V2_RevB": true,
+    "Lower_heater_block": true,
+    "Upper_block": true,
+    "Specimen_pin_8mm": true,
+    "fusion_archive": true
+  },
+  "component_count": 21,
+  "root_body_count": 0,
+  "slider_body_count": 1,
+  "slider_volume_mm3": 2332.5454999999997,
+  "guide_clearance_mm": 0.125,
+  "upper_guide_bar_overlap_height_mm": 8,
+  "front_rear_plate_inward_movement_mm": 3.175,
+  "frame_height_mm": 106,
+  "frame_measurements": [
+    {
+      "part": "Left patterned side plate - 1-8 aluminum",
+      "min_y_mm": -16.0,
+      "max_y_mm": 16.0,
+      "retained_area_fraction": 0.761095146736641
+    },
+    {
+      "part": "Right patterned side plate - 1-8 aluminum",
+      "min_y_mm": -16.0,
+      "max_y_mm": 16.0,
+      "retained_area_fraction": 0.761095146736641
+    },
+    {
+      "part": "Front window frame - 1-8 aluminum",
+      "min_y_mm": -16.0,
+      "max_y_mm": -12.825,
+      "retained_area_fraction": null
+    },
+    {
+      "part": "Rear window frame - 1-8 aluminum",
+      "min_y_mm": 12.825,
+      "max_y_mm": 16.0,
+      "retained_area_fraction": null
+    }
+  ],
+  "base_footprint_mm": [
+    65.4,
+    65.4
+  ],
+  "base_overhang_from_block_mm": 20,
+  "base_outer_mounting": "4 x M4 clearance 4.5 mm, 90-degree countersink 8.4 mm, on 50 mm square",
+  "base_block_mounting": "4 x M3 clearance 3.4 mm, underside 90-degree countersink 5.6 mm; tapped lower block",
+  "interferences": [],
+  "preview_saved": true
+}

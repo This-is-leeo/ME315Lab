@@ -1,0 +1,56 @@
+[
+  {
+    "profile": "Side",
+    "minimum_mm": 4.0,
+    "edge_mm": 4.077759801655803,
+    "between_cuts_mm": 4.0,
+    "local_webs": {
+      "nut_shoulder_height": 4.05,
+      "nut_shoulder_width": 4.025,
+      "tab_projection": 4,
+      "tab_neck": 6
+    }
+  },
+  {
+    "profile": "Front",
+    "minimum_mm": 4.1,
+    "edge_mm": 4.1,
+    "between_cuts_mm": 4.293749999999998,
+    "local_webs": {}
+  },
+  {
+    "profile": "Rear",
+    "minimum_mm": 4.1,
+    "edge_mm": 4.1,
+    "between_cuts_mm": 4.293749999999998,
+    "local_webs": {}
+  },
+  {
+    "profile": "Mount",
+    "minimum_mm": 3.999999999999999,
+    "edge_mm": 3.999999999999999,
+    "between_cuts_mm": 5.500000000000001,
+    "local_webs": {}
+  },
+  {
+    "profile": "Slider",
+    "minimum_mm": 3.999999999999999,
+    "edge_mm": 3.999999999999999,
+    "between_cuts_mm": 11.72050807568877,
+    "local_webs": {}
+  },
+  {
+    "profile": "Base",
+    "minimum_mm": 4.900000000000003,
+    "edge_mm": 4.900000000000003,
+    "between_cuts_mm": 13.399999999999999,
+    "local_webs": {}
+  },
+  {
+    "profile": "Corner washer",
+    "minimum_mm": 4.0,
+    "edge_mm": 4.0,
+    "between_cuts_mm": 100,
+    "local_webs": {}
+  }
+]

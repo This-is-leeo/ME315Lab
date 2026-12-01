@@ -1,0 +1,9 @@
+file,quantity,material,thickness_in,thickness_mm,width_in,height_in,units,countersink_geometry
+Left_patterned_side_plate_IN.dxf,1,Aluminum sheet,0.125,3.175,4.1732283464566935,1.2598425196850394,inch,False
+Right_patterned_side_plate_IN.dxf,1,Aluminum sheet,0.125,3.175,4.1732283464566935,1.2598425196850394,inch,False
+Front_window_frame_IN.dxf,1,Aluminum sheet,0.125,3.175,1.5748031496062993,4.1732283464566935,inch,False
+Rear_window_frame_IN.dxf,1,Aluminum sheet,0.125,3.175,1.5748031496062993,4.1732283464566935,inch,False
+Load_cell_mounting_plate_IN.dxf,1,Aluminum sheet,0.125,3.175,1.0,1.0,inch,False
+Sliding_press_plate_IN.dxf,1,Aluminum sheet,0.125,3.175,1.3523622047244095,1.0,inch,False
+Bottom_mounting_plate_IN.dxf,1,Aluminum sheet,0.125,3.175,2.5748031496062995,2.5748031496062995,inch,False
+Guide_spacing_shim_IN.dxf,4,Aluminum shim stock,0.011811023622047244,0.3,0.2362204724409449,0.2362204724409449,inch,False

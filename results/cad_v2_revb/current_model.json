@@ -1,0 +1,776 @@
+{
+  "name": "ME315 Contact Rig V2",
+  "intent": 2,
+  "parameters": [
+    [
+      "block_width",
+      "25.4 mm"
+    ],
+    [
+      "block_height",
+      "17.78 mm"
+    ],
+    [
+      "pin_diameter",
+      "8 mm"
+    ],
+    [
+      "pin_exposed",
+      "19.05 mm"
+    ],
+    [
+      "pin_bore",
+      "8.05 mm"
+    ],
+    [
+      "pin_straight_insertion",
+      "6.5 mm"
+    ],
+    [
+      "drill_point",
+      "118 deg"
+    ],
+    [
+      "tc_diameter",
+      "1.5 mm"
+    ],
+    [
+      "tc_near",
+      "2.5 mm"
+    ],
+    [
+      "tc_far",
+      "14 mm"
+    ],
+    [
+      "sheet_thickness",
+      "3.175 mm"
+    ],
+    [
+      "guide_clearance",
+      "0.3 mm"
+    ],
+    [
+      "heater_diameter",
+      "6 mm"
+    ],
+    [
+      "heater_length",
+      "20 mm"
+    ],
+    [
+      "heater_bore",
+      "6.05 mm"
+    ],
+    [
+      "heater_axis_height",
+      "4 mm"
+    ]
+  ],
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "volume_mm3": 10208.160034750395,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "1 x 1 x 0.7 inch block",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Centered pin bore - diameter 8.05 mm",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "118 degree blind drill point",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "Centered heater through-bore - diameter 6.05 mm",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 tap drill - 8 mm",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 tap drill - 8 mm (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 tap drill - 8 mm (2)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 tap drill - 8 mm (3)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (1)",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (2)",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (3)",
+          "adsk::fusion::ThreadFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Upper aluminum block",
+      "volume_mm3": 10725.803588064058,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        7.498798913309288e-33,
+        -6.123233995736766e-17,
+        -1.525442347641653e-16,
+        9.840597399893497e-65,
+        -1.0,
+        -1.2246467991473532e-16,
+        4.681469823653412e-17,
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        7.966,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "1 x 1 x 0.7 inch block",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Centered pin bore - diameter 8.05 mm",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "118 degree blind drill point",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "M3x0.5 top plate mounting tap drill",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 top plate mounting tap drill (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 top plate mounting tap drill (2)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 top plate mounting tap drill (3)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell bolt-head clearance pocket",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell bolt-head clearance pocket (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell bolt-head clearance pocket (2)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (1)",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (2)",
+          "adsk::fusion::ThreadFeature"
+        ],
+        [
+          "M3x0.5 - 6H tapped hole (3)",
+          "adsk::fusion::ThreadFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "volume_mm3": 1311.2228578117526,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.778,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Turn 8 mm pin with 118 degree end",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "TC diameter 1.5 - 2.5 mm from interface",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "TC diameter 1.5 - 14 mm from interface",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "volume_mm3": 1311.222857811752,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        7.498798913309288e-33,
+        -6.123233995736766e-17,
+        -2.6141533520836505e-16,
+        9.840597399893497e-65,
+        -1.0,
+        -1.2246467991473532e-16,
+        4.681469823653412e-17,
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        6.188000000000001,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Turn 8 mm pin with 118 degree end",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "TC diameter 1.5 - 2.5 mm from interface",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "TC diameter 1.5 - 14 mm from interface",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Load-cell mounting plate - 1-8 aluminum",
+      "volume_mm3": 1815.1734143454394,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        -1.525442347641653e-16,
+        9.840597399893497e-65,
+        1.0,
+        -3.749399456654644e-33,
+        4.681469823653412e-17,
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        7.966,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Mounting plate blank",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell mounting clearance - M3 on original 20 mm PCD",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell mounting clearance - M3 on original 20 mm PCD (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Load-cell mounting clearance - M3 on original 20 mm PCD (2)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Top block screw clearance - M3",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Revolve1",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "Top block screw clearance - M3 (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Revolve2",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "Top block screw clearance - M3 (2)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Revolve3",
+          "adsk::fusion::RevolveFeature"
+        ],
+        [
+          "Top block screw clearance - M3 (3)",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Revolve4",
+          "adsk::fusion::RevolveFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Existing load cell - original geometry",
+      "volume_mm3": 8850.116584489362,
+      "body_count": 1,
+      "visible": false,
+      "transform": [
+        -1.0,
+        -1.2246467991473532e-16,
+        6.123233995736766e-17,
+        -1.3310296682770112e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        -3.749399456654644e-33,
+        4.681469823653412e-17,
+        6.123233995736766e-17,
+        7.498798913309288e-33,
+        1.0,
+        8.283499999999998,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Original load cell - 25 mm x 18 mm",
+          "adsk::fusion::BaseFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Left pocketed guide - 1-8 aluminum",
+      "volume_mm3": 4712.467062417647,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Laser-cut 3.175 mm guide",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Right pocketed guide - 1-8 aluminum",
+      "volume_mm3": 4712.467062417646,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Laser-cut 3.175 mm guide",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "L guide spacing shim -8 - 0.3 mm",
+      "volume_mm3": 5.7585393340303455,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Extrude1",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "L guide spacing shim 8 - 0.3 mm",
+      "volume_mm3": 5.7585393340303455,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Extrude1",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "R guide spacing shim -8 - 0.3 mm",
+      "volume_mm3": 5.7585393340303455,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Extrude1",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "R guide spacing shim 8 - 0.3 mm",
+      "volume_mm3": 5.7585393340303455,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Extrude1",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Sliding press plate - 1-8 aluminum",
+      "volume_mm3": 2332.5454999999997,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        -2.288475490443918e-17,
+        9.840597399893497e-65,
+        1.0,
+        -3.749399456654644e-33,
+        4.6814698236534105e-17,
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        10.083499999999999,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Sliding plate with integral guide tabs",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Heater cartridge - 6 x 20 mm - 12V 40W",
+      "volume_mm3": 664.4468462342699,
+      "body_count": 3,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Heater active body - 20 mm",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Heater wire reference",
+          "adsk::fusion::ExtrudeFeature"
+        ],
+        [
+          "Heater wire reference (1)",
+          "adsk::fusion::ExtrudeFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "volume_mm3": 1311.2228578117526,
+      "body_count": 1,
+      "visible": false,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.778,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Steel interchangeable specimen",
+          "adsk::fusion::BaseFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "volume_mm3": 1311.222857811752,
+      "body_count": 1,
+      "visible": false,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        5.588,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Steel interchangeable specimen",
+          "adsk::fusion::BaseFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "volume_mm3": 1311.2228578117526,
+      "body_count": 1,
+      "visible": true,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.778,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Aluminum interchangeable specimen",
+          "adsk::fusion::BaseFeature"
+        ]
+      ]
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "volume_mm3": 1311.222857811752,
+      "body_count": 1,
+      "visible": false,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        5.588,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": [
+        [
+          "Aluminum interchangeable specimen",
+          "adsk::fusion::BaseFeature"
+        ]
+      ]
+    }
+  ]
+}

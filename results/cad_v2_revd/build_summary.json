@@ -1,0 +1,29 @@
+{
+  "document": "ME315 Contact Rig V2 Rev D",
+  "components": 45,
+  "drawings_updated": false,
+  "pin_fit": "Nominal 5-16 reference shank; final lathe fit unspecified",
+  "cell_top_depth_reference_mm": 7,
+  "top_taps_already_present": 3,
+  "sheet_mm": 1.5875,
+  "minimum_web_mm": 4,
+  "no_standoffs": true,
+  "side_mount_inner_x_mm": 12.7,
+  "sheet_components": [
+    "Load-cell mounting plate - 1-16 aluminum",
+    "Left hexagonal side plate - 1-16 aluminum",
+    "Right hexagonal side plate - 1-16 aluminum",
+    "Front narrowed window frame - 1-16 aluminum",
+    "Rear narrowed window frame - 1-16 aluminum",
+    "Sliding press plate - 1-16 aluminum",
+    "Bottom mounting plate - 1-16 aluminum",
+    "L front 24.6 corner washer - 1-16 aluminum",
+    "L front 104.2 corner washer - 1-16 aluminum",
+    "L rear 24.6 corner washer - 1-16 aluminum",
+    "L rear 104.2 corner washer - 1-16 aluminum",
+    "R front 24.6 corner washer - 1-16 aluminum",
+    "R front 104.2 corner washer - 1-16 aluminum",
+    "R rear 24.6 corner washer - 1-16 aluminum",
+    "R rear 104.2 corner washer - 1-16 aluminum"
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "status": "dimension_and_exchange_checks_passed",
+  "check_count": 93,
+  "checks": [
+    {
+      "check": "Block dimensions retained",
+      "passed": true,
+      "cage_inside_mm": [
+        25.4,
+        25.8
+      ],
+      "block_xy_mm": [
+        25.4,
+        25.4
+      ],
+      "clearance_per_face_mm": {
+        "x": 0,
+        "y": 0.2
+      },
+      "physical_slide_test_required": true
+    },
+    {
+      "check": "Two alignment tabs per front/rear side-plate edge",
+      "passed": true,
+      "tab_spans_mm": [
+        [
+          4.2,
+          10.2
+        ],
+        [
+          110.0,
+          116.0
+        ]
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": -1,
+      "end": -1,
+      "tab": [
+        -14.2875,
+        -12.7,
+        4.2,
+        10.2
+      ],
+      "slot": [
+        -14.3875,
+        -12.599999999999998,
+        4.1000000000000005,
+        10.299999999999999
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": -1,
+      "end": -1,
+      "tab": [
+        -14.2875,
+        -12.7,
+        110.0,
+        116.0
+      ],
+      "slot": [
+        -14.3875,
+        -12.599999999999998,
+        109.9,
+        116.1
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": -1,
+      "end": 1,
+      "tab": [
+        -14.2875,
+        -12.7,
+        4.2,
+        10.2
+      ],
+      "slot": [
+        -14.3875,
+        -12.599999999999998,
+        4.1000000000000005,
+        10.299999999999999
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": -1,
+      "end": 1,
+      "tab": [
+        -14.2875,
+        -12.7,
+        110.0,
+        116.0
+      ],
+      "slot": [
+        -14.3875,
+        -12.599999999999998,
+        109.9,
+        116.1
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": 1,
+      "end": -1,
+      "tab": [
+        12.7,
+        14.2875,
+        4.2,
+        10.2
+      ],
+      "slot": [
+        12.599999999999998,
+        14.3875,
+        4.1000000000000005,
+        10.299999999999999
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": 1,
+      "end": -1,
+      "tab": [
+        12.7,
+        14.2875,
+        110.0,
+        116.0
+      ],
+      "slot": [
+        12.599999999999998,
+        14.3875,
+        109.9,
+        116.1
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": 1,
+      "end": 1,
+      "tab": [
+        12.7,
+        14.2875,
+        4.2,
+        10.2
+      ],
+      "slot": [
+        12.599999999999998,
+        14.3875,
+        4.1000000000000005,
+        10.299999999999999
+      ]
+    },
+    {
+      "check": "Frame tab enclosed by matching slot",
+      "passed": true,
+      "side": 1,
+      "end": 1,
+      "tab": [
+        12.7,
+        14.2875,
+        110.0,
+        116.0
+      ],
+      "slot": [
+        12.599999999999998,
+        14.3875,
+        109.9,
+        116.1
+      ]
+    },
+    {
+      "check": "Upper slot edge ligament",
+      "passed": true,
+      "ligament_mm": 3.9999999999999942
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 65.56,
+      "opening_mm": 0,
+      "slot_z_mm": [
+        65.46000000000001,
+        71.2475
+      ],
+      "plate_z_mm": [
+        65.56,
+        67.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 65.56,
+      "opening_mm": 0.5,
+      "slot_z_mm": [
+        65.46000000000001,
+        71.2475
+      ],
+      "plate_z_mm": [
+        66.06,
+        67.64750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 65.56,
+      "opening_mm": 1,
+      "slot_z_mm": [
+        65.46000000000001,
+        71.2475
+      ],
+      "plate_z_mm": [
+        66.56,
+        68.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 65.56,
+      "opening_mm": 2,
+      "slot_z_mm": [
+        65.46000000000001,
+        71.2475
+      ],
+      "plate_z_mm": [
+        67.56,
+        69.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 65.56,
+      "opening_mm": 4,
+      "slot_z_mm": [
+        65.46000000000001,
+        71.2475
+      ],
+      "plate_z_mm": [
+        69.56,
+        71.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 83.56,
+      "opening_mm": 0,
+      "slot_z_mm": [
+        83.46000000000001,
+        89.2475
+      ],
+      "plate_z_mm": [
+        83.56,
+        85.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 83.56,
+      "opening_mm": 0.5,
+      "slot_z_mm": [
+        83.46000000000001,
+        89.2475
+      ],
+      "plate_z_mm": [
+        84.06,
+        85.64750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 83.56,
+      "opening_mm": 1,
+      "slot_z_mm": [
+        83.46000000000001,
+        89.2475
+      ],
+      "plate_z_mm": [
+        84.56,
+        86.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 83.56,
+      "opening_mm": 2,
+      "slot_z_mm": [
+        83.46000000000001,
+        89.2475
+      ],
+      "plate_z_mm": [
+        85.56,
+        87.14750000000001
+      ]
+    },
+    {
+      "check": "Horizontal plate stays captured through opening range",
+      "passed": true,
+      "plate_base_z_mm": 83.56,
+      "opening_mm": 4,
+      "slot_z_mm": [
+        83.46000000000001,
+        89.2475
+      ],
+      "plate_z_mm": [
+        87.56,
+        89.14750000000001
+      ]
+    },
+    {
+      "check": "Side guide slot lateral clearance",
+      "passed": true,
+      "tab_width_mm": 19.6,
+      "slot_width_mm": 19.8,
+      "total_play_mm": 0.2
+    },
+    {
+      "check": "Front/rear guide slot lateral clearance",
+      "passed": true,
+      "plate_width_mm": 25.0,
+      "slot_width_mm": 25.2,
+      "total_play_mm": 0.2
+    },
+    {
+      "check": "Side guide rails at least 3 mm wide",
+      "passed": true,
+      "rail_width_mm": 2.9999999999999996
+    },
+    {
+      "check": "Side tab engagement crosses full sheet",
+      "passed": true,
+      "protrusion_past_outer_face_mm": 2.4125
+    },
+    {
+      "check": "Front/rear engagement crosses full sheet",
+      "passed": true,
+      "protrusion_past_outer_face_mm": 2.0124999999999997
+    },
+    {
+      "check": "Two direct block mounting holes retained on each side",
+      "passed": true,
+      "hole_y_mm": [
+        -6,
+        6
+      ],
+      "z_mm": 10
+    },
+    {
+      "check": "Frame bolt and nut pocket heights retained",
+      "passed": true,
+      "bolt_heights_mm": [
+        24.6,
+        104.2
+      ],
+      "new_nut_pocket_center_abs_y_mm": 10.100000000000001,
+      "shift_from_rev_f_mm": -2.5999999999999996
+    },
+    {
+      "check": "Frame bolt side-axis alignment",
+      "passed": true,
+      "bolt_x_abs_mm": 13.493749999999999
+    },
+    {
+      "check": "Block window keeps four millimetre web to lower plate guide",
+      "passed": true,
+      "web_mm": 4.000000000000007
+    },
+    {
+      "check": "Upper circular locator has correct diametral clearance",
+      "passed": true,
+      "sensor_body_diameter_mm": 25,
+      "locator_diameter_mm": 25.4,
+      "radial_clearance_mm": 0.2
+    },
+    {
+      "check": "Upper plate neck ligament exceeds 3 mm",
+      "passed": true,
+      "minimum_corner_ligament_mm": 3.183639381451595,
+      "outer_end_ligament_mm": 3.8000000000000007
+    },
+    {
+      "check": "Cable channel clears seven millimetre plate relief",
+      "passed": true,
+      "frame_channel_width_mm": 8,
+      "plate_relief_width_mm": 7
+    },
+    {
+      "check": "Cable gland hex is outside front frame",
+      "passed": true,
+      "hex_start_abs_y_mm": 17,
+      "frame_outer_abs_y_mm": 14.4875,
+      "margin_mm": 2.5124999999999997
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Lower heated aluminum block"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Lower heated aluminum block"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Upper aluminum block"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Upper aluminum block"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Lower brass specimen - nominal 8 mm"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Lower brass specimen - nominal 8 mm"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Upper brass specimen - nominal 8 mm"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Upper brass specimen - nominal 8 mm"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Load cell - inverted - screwless locating"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Load cell - inverted - screwless locating"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Left hexagonal side plate - 1-16 aluminum"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Right hexagonal side plate - 1-16 aluminum"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Front narrowed window frame - 1-16 aluminum"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Rear narrowed window frame - 1-16 aluminum"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L direct block M3x8 screw -6"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "L direct block M3x8 screw -6"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L direct block M3x8 screw 6"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "L direct block M3x8 screw 6"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R direct block M3x8 screw -6"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "R direct block M3x8 screw -6"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R direct block M3x8 screw 6"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "R direct block M3x8 screw 6"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Bottom mounting plate - 1-16 aluminum"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Bottom mounting plate - 1-16 aluminum"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "Original heater cartridge and leads"
+    },
+    {
+      "check": "Original placement retained",
+      "passed": true,
+      "component": "Original heater cartridge and leads"
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L front 24.6 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L front 24.6 M3 nut reference",
+      "dy_mm": 2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L front 24.6 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L front 24.6 M3x6 screw reference",
+      "dy_mm": 2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L front 104.2 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L front 104.2 M3 nut reference",
+      "dy_mm": 2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L front 104.2 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L front 104.2 M3x6 screw reference",
+      "dy_mm": 2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L rear 24.6 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L rear 24.6 M3 nut reference",
+      "dy_mm": -2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L rear 24.6 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L rear 24.6 M3x6 screw reference",
+      "dy_mm": -2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L rear 104.2 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L rear 104.2 M3 nut reference",
+      "dy_mm": -2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "L rear 104.2 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "L rear 104.2 M3x6 screw reference",
+      "dy_mm": -2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R front 24.6 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R front 24.6 M3 nut reference",
+      "dy_mm": 2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R front 24.6 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R front 24.6 M3x6 screw reference",
+      "dy_mm": 2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R front 104.2 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R front 104.2 M3 nut reference",
+      "dy_mm": 2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R front 104.2 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R front 104.2 M3x6 screw reference",
+      "dy_mm": 2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R rear 24.6 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R rear 24.6 M3 nut reference",
+      "dy_mm": -2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R rear 24.6 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R rear 24.6 M3x6 screw reference",
+      "dy_mm": -2.6
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R rear 104.2 M3 nut reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R rear 104.2 M3 nut reference",
+      "dy_mm": -2.5999999999999996
+    },
+    {
+      "check": "Preserved original solid definition",
+      "passed": true,
+      "component": "R rear 104.2 M3x6 screw reference"
+    },
+    {
+      "check": "Corner hardware translates with frame",
+      "passed": true,
+      "component": "R rear 104.2 M3x6 screw reference",
+      "dy_mm": -2.6
+    },
+    {
+      "check": "Assembly still contains all 33 visible part instances",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No CAD-kernel import or solid boolean collision checks have run.",
+    "Existing X guide has zero nominal clearance because the side panels directly mount on the unchanged lower block. Confirm measured block width, edge finish, and sliding fit before use.",
+    "Geometry fit checks do not establish load capacity or performance at temperature."
+  ],
+  "full_fusion_check_script": "ME315_RevG.py"
+}

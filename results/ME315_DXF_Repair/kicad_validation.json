@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Bottom_mounting_plate_-_1-16_aluminum.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Front_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Left_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Rear_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Rev_F_lower_rectangular_support_plate_-_no_screw_holes.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Rev_F_upper_rectangular_locator_plate_-_diameter_25_4.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  },
+  {
+    "file": "Right_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\r\n            a blank line signifies the end of comments.\r\n* File name (*.idf): "
+  }
+]

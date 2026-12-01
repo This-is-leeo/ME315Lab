@@ -1,0 +1,86 @@
+[
+  {
+    "file": "Bottom_mounting_plate_-_1-16_aluminum.dxf",
+    "entities": 12,
+    "size_inches": [
+      2.5748031496062995,
+      2.5748031496062995
+    ],
+    "source_translation_inches": [
+      1.2874015748031498,
+      1.2874015748031498
+    ]
+  },
+  {
+    "file": "Front_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "entities": 32,
+    "size_inches": [
+      1.574803149606299,
+      4.5078740157480315
+    ],
+    "source_translation_inches": [
+      0.7874015748031495,
+      -0.0
+    ]
+  },
+  {
+    "file": "Left_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "entities": 118,
+    "size_inches": [
+      1.5354330708661417,
+      4.5078740157480315
+    ],
+    "source_translation_inches": [
+      0.7677165354330708,
+      -0.0
+    ]
+  },
+  {
+    "file": "Rear_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "entities": 28,
+    "size_inches": [
+      1.574803149606299,
+      4.5078740157480315
+    ],
+    "source_translation_inches": [
+      0.7874015748031495,
+      -0.0
+    ]
+  },
+  {
+    "file": "Rev_F_lower_rectangular_support_plate_-_no_screw_holes.dxf",
+    "entities": 12,
+    "size_inches": [
+      1.3149606299212597,
+      1.2992125984251968
+    ],
+    "source_translation_inches": [
+      0.6574803149606299,
+      0.6496062992125984
+    ]
+  },
+  {
+    "file": "Rev_F_upper_rectangular_locator_plate_-_diameter_25_4.dxf",
+    "entities": 16,
+    "size_inches": [
+      1.3149606299212597,
+      1.2992125984251968
+    ],
+    "source_translation_inches": [
+      0.6574803149606299,
+      0.6496062992125984
+    ]
+  },
+  {
+    "file": "Right_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "entities": 118,
+    "size_inches": [
+      1.5354330708661417,
+      4.5078740157480315
+    ],
+    "source_translation_inches": [
+      0.767716535433071,
+      -0.0
+    ]
+  }
+]

@@ -1,0 +1,771 @@
+{
+  "document": "ME315 Contact Rig V2 Rev E",
+  "components": 37,
+  "hybrid": true,
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Upper aluminum block",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Lower brass specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Upper brass specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Load-cell mounting plate - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Existing load cell - upper taps represented",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Left hexagonal side plate - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Right hexagonal side plate - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Front narrowed window frame - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Rear narrowed window frame - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L direct block M3x8 screw -6",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L direct block M3x8 screw 6",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R direct block M3x8 screw -6",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R direct block M3x8 screw 6",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Sliding press plate - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Bottom mounting plate - 1-16 aluminum",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Original heater cartridge and leads",
+      "bodies": 3,
+      "visible": true
+    },
+    {
+      "name": "L front 24.6 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L front 24.6 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L front 104.2 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L front 104.2 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L rear 24.6 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L rear 24.6 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L rear 104.2 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "L rear 104.2 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R front 24.6 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R front 24.6 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R front 104.2 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R front 104.2 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R rear 24.6 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R rear 24.6 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R rear 104.2 M3 nut reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "R rear 104.2 M3x6 screw reference",
+      "bodies": 1,
+      "visible": true
+    },
+    {
+      "name": "Lower steel specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": false
+    },
+    {
+      "name": "Upper steel specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": false
+    },
+    {
+      "name": "Lower aluminum specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": false
+    },
+    {
+      "name": "Upper aluminum specimen - nominal 8 mm",
+      "bodies": 1,
+      "visible": false
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Lower heated aluminum block",
+      "dimensions_mm": [
+        25.4,
+        25.4,
+        17.78
+      ],
+      "volume_mm3": 10137.813109546532,
+      "unchanged_from_RevD": true,
+      "cylinders": [
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            9.5,
+            9.5,
+            0.0
+          ],
+          "origin_world_mm": [
+            9.5,
+            9.5,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              8.2355,
+              8.2355,
+              0.0
+            ],
+            [
+              10.764499999999998,
+              10.764499999999998,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            9.5,
+            -9.5,
+            0.0
+          ],
+          "origin_world_mm": [
+            9.5,
+            -9.5,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              8.2355,
+              -10.764499999999998,
+              0.0
+            ],
+            [
+              10.764499999999998,
+              -8.2355,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            -9.5,
+            9.5,
+            0.0
+          ],
+          "origin_world_mm": [
+            -9.5,
+            9.5,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -10.764499999999998,
+              8.2355,
+              0.0
+            ],
+            [
+              -8.2355,
+              10.764499999999998,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            -9.5,
+            -9.5,
+            0.0
+          ],
+          "origin_world_mm": [
+            -9.5,
+            -9.5,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -10.764499999999998,
+              -10.764499999999998,
+              0.0
+            ],
+            [
+              -8.2355,
+              -8.2355,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            12.7,
+            6.0,
+            10.0
+          ],
+          "origin_world_mm": [
+            12.7,
+            6.0,
+            10.0
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "bbox_mm": [
+            [
+              4.699999999999999,
+              4.7355,
+              8.7355
+            ],
+            [
+              12.7,
+              7.2645,
+              11.2645
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            12.7,
+            -6.0,
+            10.0
+          ],
+          "origin_world_mm": [
+            12.7,
+            -6.0,
+            10.0
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "bbox_mm": [
+            [
+              4.699999999999999,
+              -7.2645,
+              8.7355
+            ],
+            [
+              12.7,
+              -4.7355,
+              11.2645
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            -12.7,
+            6.0,
+            10.0
+          ],
+          "origin_world_mm": [
+            -12.7,
+            6.0,
+            10.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "bbox_mm": [
+            [
+              -12.7,
+              4.7355,
+              8.7355
+            ],
+            [
+              -4.699999999999999,
+              7.2645,
+              11.2645
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            -12.7,
+            -6.0,
+            10.0
+          ],
+          "origin_world_mm": [
+            -12.7,
+            -6.0,
+            10.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "bbox_mm": [
+            [
+              -12.7,
+              -7.2645,
+              8.7355
+            ],
+            [
+              -4.699999999999999,
+              -4.7355,
+              11.2645
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 6.05,
+          "origin_local_mm": [
+            0.0,
+            12.7,
+            4.0
+          ],
+          "origin_world_mm": [
+            0.0,
+            12.7,
+            4.0
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "bbox_mm": [
+            [
+              -3.025,
+              -12.7,
+              0.9750000000000003
+            ],
+            [
+              3.025,
+              12.7,
+              7.025
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 7.9375,
+          "origin_local_mm": [
+            0.0,
+            0.0,
+            17.78
+          ],
+          "origin_world_mm": [
+            0.0,
+            0.0,
+            17.78
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "bbox_mm": [
+            [
+              -3.96875,
+              -3.96875,
+              11.280000000000001
+            ],
+            [
+              3.96875,
+              3.96875,
+              17.78
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Upper aluminum block",
+      "dimensions_mm": [
+        25.4,
+        25.4,
+        17.78
+      ],
+      "volume_mm3": 10806.15511509439,
+      "unchanged_from_RevD": true,
+      "cylinders": [
+        {
+          "diameter_mm": 5.8,
+          "origin_local_mm": [
+            0.0,
+            -10.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            0.0,
+            10.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -2.9,
+              -12.7,
+              0.0
+            ],
+            [
+              2.9,
+              -7.1,
+              3.2000000000000006
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 5.800000000000001,
+          "origin_local_mm": [
+            -8.660254037844386,
+            5.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            -8.660254037844386,
+            -5.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -11.560254037844386,
+              2.0999999999999996,
+              0.0
+            ],
+            [
+              -5.760254037844385,
+              7.9,
+              3.2000000000000006
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 5.800000000000001,
+          "origin_local_mm": [
+            8.660254037844386,
+            5.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            8.660254037844386,
+            -5.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              5.760254037844385,
+              2.0999999999999996,
+              0.0
+            ],
+            [
+              11.560254037844386,
+              7.9,
+              3.2000000000000006
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            0.0,
+            -10.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -1.2645,
+              8.7355,
+              0.0
+            ],
+            [
+              1.2645,
+              11.2645,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            8.660254037844386,
+            -5.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            8.660254037844386,
+            5.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              7.3957540378443865,
+              -6.2645,
+              0.0
+            ],
+            [
+              9.924754037844385,
+              -3.7355,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 2.529,
+          "origin_local_mm": [
+            -8.660254037844386,
+            -5.0,
+            0.0
+          ],
+          "origin_world_mm": [
+            -8.660254037844386,
+            5.0,
+            65.56
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bbox_mm": [
+            [
+              -9.924754037844385,
+              -6.2645,
+              0.0
+            ],
+            [
+              -7.3957540378443865,
+              -3.7355,
+              6.000000000000001
+            ]
+          ]
+        },
+        {
+          "diameter_mm": 7.9375,
+          "origin_local_mm": [
+            0.0,
+            0.0,
+            17.78
+          ],
+          "origin_world_mm": [
+            0.0,
+            -2.177422008883994e-15,
+            47.78
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "bbox_mm": [
+            [
+              -3.96875,
+              -3.96875,
+              11.280000000000001
+            ],
+            [
+              3.96875,
+              3.96875,
+              17.78
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sheets": [
+    {
+      "name": "Load-cell mounting plate - 1-16 aluminum",
+      "thickness_mm": 1.5875
+    },
+    {
+      "name": "Left hexagonal side plate - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995
+    },
+    {
+      "name": "Right hexagonal side plate - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995
+    },
+    {
+      "name": "Front narrowed window frame - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995
+    },
+    {
+      "name": "Rear narrowed window frame - 1-16 aluminum",
+      "thickness_mm": 1.5874999999999995
+    },
+    {
+      "name": "Sliding press plate - 1-16 aluminum",
+      "thickness_mm": 1.5875
+    },
+    {
+      "name": "Bottom mounting plate - 1-16 aluminum",
+      "thickness_mm": 1.5875
+    }
+  ],
+  "direct_side_mounts": [
+    {
+      "name": "Left hexagonal side plate - 1-16 aluminum",
+      "inner_x_mm": -12.7,
+      "gap_mm": 0
+    },
+    {
+      "name": "Right hexagonal side plate - 1-16 aluminum",
+      "inner_x_mm": 12.7,
+      "gap_mm": 0
+    }
+  ],
+  "interferences": []
+}

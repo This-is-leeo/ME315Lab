@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "native_file": "C:\\Users\\leeoy\\Desktop\\PU\\Me 315\\ME315Lab\\results\\ME315_RevF\\ME315_Contact_Rig_V2_RevF.f3d",
+  "dxf_files": [
+    "Left_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "Right_hexagonal_side_plate_-_1-16_aluminum.dxf",
+    "Front_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "Rear_narrowed_window_frame_-_1-16_aluminum.dxf",
+    "Bottom_mounting_plate_-_1-16_aluminum.dxf",
+    "Rev_F_lower_rectangular_support_plate_-_no_screw_holes.dxf",
+    "Rev_F_upper_rectangular_locator_plate_-_diameter_25_4.dxf"
+  ],
+  "source_unchanged": "ME315 Contact Rig V2 Rev E",
+  "cloud_saved": true,
+  "cloud_error": null,
+  "interferences": [],
+  "feature_warnings": [],
+  "dimensions_mm": {
+    "thickness": 1.5875,
+    "main_rectangle": [
+      24.9,
+      33.0
+    ],
+    "overall_span": 33.4,
+    "tab_width": 17.851963661,
+    "locator_diameter": 25.4,
+    "sensor_diameter": 25.0,
+    "lower_plate_z": [
+      65.56,
+      67.14750000000001
+    ],
+    "upper_plate_z": [
+      83.56,
+      85.14750000000001
+    ]
+  }
+}

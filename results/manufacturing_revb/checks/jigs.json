@@ -1,0 +1,192 @@
+[
+  {
+    "file": "J1_Pin_Seat_Guide",
+    "kind": "block cap",
+    "block_face_mm": [
+      25.4,
+      25.4
+    ],
+    "socket_mm": [
+      25.7,
+      25.7
+    ],
+    "plate_thickness_mm": 8,
+    "socket_depth_mm": 12,
+    "holes_mm": [
+      [
+        12.7,
+        12.7,
+        8.25
+      ]
+    ],
+    "print_bbox_mm": [
+      33.7,
+      33.7,
+      20
+    ]
+  },
+  {
+    "file": "J2_Four_M3_Holes_Guide",
+    "kind": "block cap",
+    "block_face_mm": [
+      25.4,
+      25.4
+    ],
+    "socket_mm": [
+      25.7,
+      25.7
+    ],
+    "plate_thickness_mm": 8,
+    "socket_depth_mm": 12,
+    "holes_mm": [
+      [
+        3.2,
+        3.2,
+        2.7
+      ],
+      [
+        3.2,
+        22.2,
+        2.7
+      ],
+      [
+        22.2,
+        3.2,
+        2.7
+      ],
+      [
+        22.2,
+        22.2,
+        2.7
+      ]
+    ],
+    "print_bbox_mm": [
+      33.7,
+      33.7,
+      20
+    ]
+  },
+  {
+    "file": "J3_Load_Cell_Relief_Guide",
+    "kind": "block cap",
+    "block_face_mm": [
+      25.4,
+      25.4
+    ],
+    "socket_mm": [
+      25.7,
+      25.7
+    ],
+    "plate_thickness_mm": 8,
+    "socket_depth_mm": 12,
+    "holes_mm": [
+      [
+        12.7,
+        2.6999998509883874,
+        6.0
+      ],
+      [
+        4.039745833107769,
+        17.7000000745058,
+        6.0
+      ],
+      [
+        21.360254166892226,
+        17.70000007450581,
+        6.0
+      ]
+    ],
+    "print_bbox_mm": [
+      33.7,
+      33.7,
+      20
+    ]
+  },
+  {
+    "file": "J4_Heater_Bore_Guide",
+    "kind": "block cap",
+    "block_face_mm": [
+      25.4,
+      17.78
+    ],
+    "socket_mm": [
+      25.7,
+      18.080000000000002
+    ],
+    "plate_thickness_mm": 8,
+    "socket_depth_mm": 12,
+    "holes_mm": [
+      [
+        12.7,
+        4,
+        6.25
+      ]
+    ],
+    "print_bbox_mm": [
+      33.7,
+      26.080000000000002,
+      20
+    ]
+  },
+  {
+    "file": "J5_Side_M3_Holes_Guide",
+    "kind": "block cap",
+    "block_face_mm": [
+      25.4,
+      17.78
+    ],
+    "socket_mm": [
+      25.7,
+      18.080000000000002
+    ],
+    "plate_thickness_mm": 8,
+    "socket_depth_mm": 12,
+    "holes_mm": [
+      [
+        4.7,
+        10,
+        2.7
+      ],
+      [
+        20.7,
+        10,
+        2.7
+      ]
+    ],
+    "print_bbox_mm": [
+      33.7,
+      26.080000000000002,
+      20
+    ]
+  },
+  {
+    "file": "J6_Pin_TC_V_Block",
+    "kind": "pin V block",
+    "print_bbox_mm": [
+      28,
+      32,
+      15
+    ],
+    "pin_axis_z_mm": 9.65685424949238,
+    "contact_stop_y_mm": 3,
+    "guide_stations_y_mm": [
+      6,
+      11
+    ]
+  },
+  {
+    "file": "J7_Pin_TC_Guide_Cover",
+    "kind": "pin guide cover",
+    "print_bbox_mm": [
+      28,
+      28,
+      10
+    ],
+    "guide_hole_mm": 1.7,
+    "guide_stations_y_mm": [
+      6,
+      11
+    ],
+    "assembly": "Invert cover over V block: transform x->-x, z->20-z; feet land at z=10. Pin axis z=9.656854 mm."
+  }
+]

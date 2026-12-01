@@ -1,0 +1,153 @@
+{
+  "units": "mm",
+  "specimen_exposure": 19.05,
+  "pin_contact_z": 36.83,
+  "pin_total_length": 27.96846399158593,
+  "pin_cylindrical_engagement": 6.51502151547569,
+  "pin_tip_included_angle_deg": 118,
+  "tc_centers_from_interface": [
+    2.5,
+    14
+  ],
+  "tc_diameter": 1.5,
+  "heater_axis_to_pin_axis": "intersect in plan at x=y=0",
+  "minimum_pin_tip_to_heater_bore_web": 1.83653600841407,
+  "source_load_cell_hole_centers": [
+    [
+      8.660254166892226,
+      -5.000000074505811
+    ],
+    [
+      -8.66025416689223,
+      -5.000000074505804
+    ],
+    [
+      -0.0,
+      10.000000149011612
+    ]
+  ],
+  "sheet_thickness": 3.175,
+  "guide_side_clearance": 0.3,
+  "tab_side_clearance": 0.2,
+  "vertical_tab_travel_down_before_window": 6.834999999999994,
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Upper aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Load-cell mounting plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Existing load cell - original geometry",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Left pocketed guide - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Right pocketed guide - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "L guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "L guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "R guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "R guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Sliding press plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Heater cartridge - 6 x 20 mm - 12V 40W",
+      "visible": true,
+      "bodies": 3,
+      "valid": true
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true
+    }
+  ],
+  "notes": [
+    "M3 cosmetic thread failed; tap-drill geometry present: 3 : cannot get the thread data for your input",
+    "M3 cosmetic thread failed; tap-drill geometry present: 3 : cannot get the thread data for your input",
+    "M3 cosmetic thread failed; tap-drill geometry present: 3 : cannot get the thread data for your input",
+    "M3 cosmetic thread failed; tap-drill geometry present: 3 : cannot get the thread data for your input",
+    "Upper M3 thread annotation: 3 : cannot get the thread data for your input",
+    "Upper M3 thread annotation: 3 : cannot get the thread data for your input",
+    "Upper M3 thread annotation: 3 : cannot get the thread data for your input",
+    "Upper M3 thread annotation: 3 : cannot get the thread data for your input"
+  ]
+}

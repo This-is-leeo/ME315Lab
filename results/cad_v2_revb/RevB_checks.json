@@ -1,0 +1,173 @@
+{
+  "name": "ME315 Contact Rig V2 Rev B",
+  "intent": 2,
+  "hybrid": true,
+  "pin_exposure_mm": 15.0,
+  "pin_overall_mm": 23.91846399158593,
+  "contact_z_mm": 32.78,
+  "tc_distance_from_contact_mm": [
+    3,
+    8
+  ],
+  "tc_spacing_mm": 5,
+  "frame_height_mm": 102,
+  "side_stats": [
+    {
+      "side": -1,
+      "face_area_mm2": 2386.4415944622524,
+      "nominal_envelope_mm2": 3264
+    },
+    {
+      "side": 1,
+      "face_area_mm2": 2386.4415944622538,
+      "nominal_envelope_mm2": 3264
+    }
+  ],
+  "parts": [
+    {
+      "name": "Lower heated aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 10208.160034750395
+    },
+    {
+      "name": "Upper aluminum block",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 10725.803588064058
+    },
+    {
+      "name": "Lower brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper brass specimen - 8 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    },
+    {
+      "name": "Load-cell mounting plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1815.1734143454394
+    },
+    {
+      "name": "Existing load cell - original geometry",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 8850.116584489362
+    },
+    {
+      "name": "Left patterned side plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 7576.95206241765
+    },
+    {
+      "name": "Right patterned side plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 7576.952062417652
+    },
+    {
+      "name": "Front window frame - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 4538.228124835286
+    },
+    {
+      "name": "Rear window frame - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 4766.828124835286
+    },
+    {
+      "name": "L guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "L guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "R guide spacing shim -8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "R guide spacing shim 8 - 0.3 mm",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 5.7585393340303455
+    },
+    {
+      "name": "Sliding press plate - 1-8 aluminum",
+      "visible": true,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 2332.5454999999997
+    },
+    {
+      "name": "Heater cartridge - 6 x 20 mm - 12V 40W",
+      "visible": true,
+      "bodies": 3,
+      "valid": true,
+      "volume_mm3": 664.4468462342699
+    },
+    {
+      "name": "Lower steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper steel specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    },
+    {
+      "name": "Lower aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.6476538591248
+    },
+    {
+      "name": "Upper aluminum specimen - 8 mm",
+      "visible": false,
+      "bodies": 1,
+      "valid": true,
+      "volume_mm3": 1107.647653859125
+    }
+  ],
+  "notes": [],
+  "drill_jigs_created": false,
+  "interferences": [],
+  "step_success": false,
+  "f3d_success": true
+}

@@ -1,0 +1,344 @@
+{
+  "document": "ME315 Contact Rig V2 Rev F",
+  "root": "ME315 Contact Rig V2 Rev F",
+  "components": [
+    {
+      "name": "Upper aluminum block:1",
+      "component": "Upper aluminum block",
+      "bbox": [
+        [
+          -12.71,
+          -12.71,
+          47.77
+        ],
+        [
+          12.71,
+          12.71,
+          65.57
+        ]
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        6.556,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        {
+          "name": "Body1",
+          "bbox": [
+            [
+              -12.7,
+              -12.7,
+              0.0
+            ],
+            [
+              12.7,
+              12.7,
+              17.78
+            ]
+          ],
+          "volume_mm3": 10806.15511509439
+        }
+      ],
+      "sketches": [],
+      "features": [
+        {
+          "name": "Upper aluminum block geometry 1",
+          "type": "adsk::fusion::BaseFeature",
+          "health": 0
+        }
+      ]
+    },
+    {
+      "name": "Load cell - inverted - screwless locating:1",
+      "component": "Load cell - inverted - screwless locating",
+      "bbox": [
+        [
+          -12.51,
+          -54.01,
+          67.1375
+        ],
+        [
+          12.51,
+          12.51,
+          85.1575
+        ]
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        8.51475,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        {
+          "name": "Body1",
+          "bbox": [
+            [
+              -12.5,
+              -12.5,
+              0.0
+            ],
+            [
+              12.5,
+              54.0,
+              18.0
+            ]
+          ],
+          "volume_mm3": 8765.293582842436
+        }
+      ],
+      "sketches": [],
+      "features": [
+        {
+          "name": "Existing load cell - upper taps represented geometry 1",
+          "type": "adsk::fusion::BaseFeature",
+          "health": 0
+        }
+      ]
+    },
+    {
+      "name": "Upper aluminum specimen - nominal 8 mm:1",
+      "component": "Upper aluminum specimen - nominal 8 mm",
+      "bbox": [
+        [
+          -4.01,
+          -4.011176,
+          32.77
+        ],
+        [
+          4.01,
+          4.01,
+          54.29
+        ]
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        4.7780000000000005,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        {
+          "name": "Body1",
+          "bbox": [
+            [
+              -4.0,
+              -4.0,
+              -6.5
+            ],
+            [
+              4.0,
+              4.0,
+              15.0
+            ]
+          ],
+          "volume_mm3": 1061.5540569822147
+        }
+      ],
+      "sketches": [],
+      "features": [
+        {
+          "name": "Upper aluminum specimen - nominal 8 mm geometry 1",
+          "type": "adsk::fusion::BaseFeature",
+          "health": 0
+        }
+      ]
+    },
+    {
+      "name": "Rev F lower rectangular support plate - no screw holes:1",
+      "component": "Rev F lower rectangular support plate - no screw holes",
+      "bbox": [
+        [
+          -16.71,
+          -16.51,
+          65.55
+        ],
+        [
+          16.71,
+          16.51,
+          67.1575
+        ]
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        6.556,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        {
+          "name": "Lower solid support plate",
+          "bbox": [
+            [
+              -16.7,
+              -16.5,
+              0.0
+            ],
+            [
+              16.7,
+              16.5,
+              1.5875
+            ]
+          ],
+          "volume_mm3": 1545.3386846506185
+        }
+      ],
+      "sketches": [
+        {
+          "name": "Rev F rectangular outline with two guide tabs",
+          "lines": 12,
+          "circles": 0
+        }
+      ],
+      "features": [
+        {
+          "name": "Rev F plate - 1-16 inch aluminum",
+          "type": "adsk::fusion::ExtrudeFeature",
+          "health": 0
+        }
+      ]
+    },
+    {
+      "name": "Rev F upper rectangular locator plate - diameter 25.4:1",
+      "component": "Rev F upper rectangular locator plate - diameter 25.4",
+      "bbox": [
+        [
+          -16.71,
+          -16.51,
+          83.55
+        ],
+        [
+          16.71,
+          16.51,
+          85.1575
+        ]
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        8.356,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        {
+          "name": "Upper circular locator plate",
+          "bbox": [
+            [
+              -16.7,
+              -16.5,
+              0.0
+            ],
+            [
+              16.7,
+              16.5,
+              1.5875
+            ]
+          ],
+          "volume_mm3": 740.9405615833062
+        }
+      ],
+      "sketches": [
+        {
+          "name": "Rev F rectangular outline with two guide tabs",
+          "lines": 12,
+          "circles": 1
+        }
+      ],
+      "features": [
+        {
+          "name": "Rev F plate - 1-16 inch aluminum",
+          "type": "adsk::fusion::ExtrudeFeature",
+          "health": 0
+        }
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "name": "sheet_thickness",
+      "expression": "1.5875 mm"
+    },
+    {
+      "name": "nut_pocket_height",
+      "expression": "5.7 mm"
+    },
+    {
+      "name": "revF_locator_diameter",
+      "expression": "25.4 mm"
+    },
+    {
+      "name": "revF_plate_main_width",
+      "expression": "24.9 mm"
+    },
+    {
+      "name": "revF_plate_main_length",
+      "expression": "33 mm"
+    },
+    {
+      "name": "revF_plate_tab_span",
+      "expression": "33.4 mm"
+    }
+  ]
+}

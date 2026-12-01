@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Bottom_mounting_plate_unchanged.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Front_guide_frame_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Left_side_plate_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Lower_support_plate_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Rear_guide_frame_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Right_side_plate_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  },
+  {
+    "file": "Upper_locator_plate_RevG.dxf",
+    "exit_code": 0,
+    "converted": true,
+    "diagnostics": "* DXF filename: * Units (mm,in): * Geometry name: * Part name: * Height: * COMMENTS: any non-blank line is a comment;\n            a blank line signifies the end of comments.\n* File name (*.idf): "
+  }
+]
