@@ -1,0 +1,1 @@
+{"run_label":"brass_1A_Load_3","requested_duration_s":180,"serial_port":"COM3","baud":9600,"status":"stopped early","row_count":1,"last_elapsed_s":0,"first_received_utc":"2026-12-02T02:29:11.940Z","last_received_utc":"2026-12-02T02:29:11.940Z","offline_replay":false,"load_cell_units":"uncalibrated ADC counts"}

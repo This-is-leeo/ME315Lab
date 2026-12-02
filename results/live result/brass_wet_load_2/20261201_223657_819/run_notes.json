@@ -1,0 +1,1 @@
+{"run_label":"brass_wet_load_2","requested_duration_s":180,"serial_port":"COM3","baud":9600,"status":"stopped early","row_count":3,"last_elapsed_s":2,"first_received_utc":"2026-12-02T03:36:59.350Z","last_received_utc":"2026-12-02T03:37:01.369Z","offline_replay":false,"load_cell_units":"uncalibrated ADC counts"}

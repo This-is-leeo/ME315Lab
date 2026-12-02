@@ -1,0 +1,1 @@
+{"run_label":"test","requested_duration_s":180,"serial_port":"COM3","baud":9600,"status":"stopped early","row_count":22,"last_elapsed_s":21,"first_received_utc":"2026-12-02T03:35:40.207Z","last_received_utc":"2026-12-02T03:36:01.199Z","offline_replay":false,"load_cell_units":"uncalibrated ADC counts"}

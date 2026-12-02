@@ -1,0 +1,2 @@
+elapsed_s,esp32_ms,received_utc,tc1_c,tc1_status,tc2_c,tc2_status,tc3_c,tc3_status,tc4_c,tc4_status,hx711_raw_counts,hx711_zeroed_counts,hx711_samples,hx711_status,tare_status
+0,1152,2026-12-02T02:29:11.940Z,31.25,OK,30,OK,30.75,OK,30.25,OK,38797,,11,OK,NOT_SET

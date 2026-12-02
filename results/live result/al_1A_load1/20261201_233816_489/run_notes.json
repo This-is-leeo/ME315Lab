@@ -1,0 +1,1 @@
+{"run_label":"al_1A_load1","requested_duration_s":180,"serial_port":"COM3","baud":9600,"status":"complete","row_count":178,"last_elapsed_s":179,"first_received_utc":"2026-12-02T04:38:18.012Z","last_received_utc":"2026-12-02T04:41:17.043Z","offline_replay":false,"load_cell_units":"uncalibrated ADC counts"}

@@ -1,0 +1,4 @@
+elapsed_s,esp32_ms,received_utc,tc1_c,tc1_status,tc2_c,tc2_status,tc3_c,tc3_status,tc4_c,tc4_status,hx711_raw_counts,hx711_zeroed_counts,hx711_samples,hx711_status,tare_status
+0,1152,2026-12-02T03:36:59.350Z,45.75,OK,44.5,OK,44.75,OK,45,OK,-85378,,11,OK,NOT_SET
+1,2152,2026-12-02T03:37:00.349Z,45.5,OK,44.25,OK,44.75,OK,44.5,OK,-85463,,11,OK,NOT_SET
+2,3152,2026-12-02T03:37:01.369Z,45.25,OK,44.25,OK,44.5,OK,44,OK,-85291,,10,OK,NOT_SET

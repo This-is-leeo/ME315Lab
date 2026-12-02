@@ -1,0 +1,1 @@
+{"run_label":"al_wet_load1","requested_duration_s":180,"serial_port":"COM3","baud":9600,"status":"complete","row_count":179,"last_elapsed_s":179,"first_received_utc":"2026-12-02T05:21:04.799Z","last_received_utc":"2026-12-02T05:24:03.808Z","offline_replay":false,"load_cell_units":"uncalibrated ADC counts"}
