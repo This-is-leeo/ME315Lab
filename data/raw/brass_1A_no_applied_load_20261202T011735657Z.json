@@ -1,0 +1,33 @@
+{
+  "material": "brass",
+  "heater_current_setpoint_A": 1,
+  "loading_condition": "no applied load",
+  "requested_duration_s": 180,
+  "serial_port": "COM3",
+  "baud": 9600,
+  "load_cell_units": "uncalibrated ADC counts",
+  "run_status": "complete",
+  "requested_at_utc": "2026-12-01T20:17:35.7493264-05:00",
+  "csv_file": "brass_1A_no_applied_load_20261202T011735657Z.csv",
+  "quality": {
+    "row_count": 179,
+    "first_elapsed_s": 0.0,
+    "last_elapsed_s": 179.0,
+    "first_received_utc": "2026-12-02T01:17:53.175+00:00",
+    "last_received_utc": "2026-12-02T01:20:52.173+00:00",
+    "invalid_sensor_rows": {
+      "tc1_status": 0,
+      "tc2_status": 0,
+      "tc3_status": 0,
+      "tc4_status": 0,
+      "hx711_status": 0
+    },
+    "gaps_over_1_5_s": [
+      {
+        "previous_elapsed_s": 161.0,
+        "next_elapsed_s": 163.0,
+        "interval_s": 2.0
+      }
+    ]
+  }
+}

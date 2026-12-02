@@ -65,3 +65,55 @@ tare. The original acquisition file is not edited by the plotting function.
 
 - [pyserial serial communication](https://pyserial.readthedocs.io/en/latest/shortintro.html)
 - [MATLAB readtable](https://www.mathworks.com/help/matlab/ref/readtable.html)
+
+## Optional: watch and record live for three minutes
+
+`live_experiment.m` is a separate live-view tool; the original record-first and
+plot-later tools above remain available. No ESP32 firmware update is needed.
+Requires MATLAB R2021a or newer, with no additional toolboxes.
+
+1. Close the PlatformIO Serial Monitor and any other recorder using COM3.
+2. In MATLAB, set Current Folder to this `acquisition` folder.
+3. Enter:
+
+```matlab
+[csvFile, fig] = live_experiment("COM3", 180, "experiment");
+```
+
+Four colored temperature traces and a separate HX711 raw-count trace update
+as readings arrive (about once a second). The horizontal axis covers 0-3 minutes.
+The timer begins at the first complete sensor row; the run stops automatically
+after 180 seconds by default. You can press Stop and save, or close the figure, to stop early.
+Closing during a run stops collection and leaves the saved graph visible; close
+it again after collection finishes to dismiss it. Ctrl+C preserves earlier CSV
+rows and releases the port, but may skip the final PNG export.
+
+Replace `experiment` with a descriptive run label, for example
+`brass_1A_no_applied_load`. It is a test label only: the software does not
+set heater current or verify the applied load. All new live-run outputs are
+saved together, grouped by test name:
+
+```text
+results/
+  live result/
+    brass_1A_no_applied_load/
+      YYYYMMDD_HHMMSS_mmm/
+        data.csv
+        graph.png
+        run_notes.json
+```
+
+Each invocation creates a fresh timestamped run folder, even when the test name
+is reused. Test names are converted to safe folder names (spaces and punctuation
+become underscores). Earlier recordings in other folders are left in place.
+
+Sensor errors appear as gaps, and time gaps longer than 1.5 seconds are shown
+as breaks in the traces. A missing HX711 does not prevent temperatures from
+being plotted. The load trace is in ADC counts until force calibration is done.
+Opening COM3 may reset the ESP32 and clear its tare. Do not run the Python
+recorder and this MATLAB tool against the same port simultaneously.
+
+The optional ReplayFile argument is for offline verification only and produces
+files marked OFFLINE_REPLAY; it does not collect hardware measurements.
+
+- [MATLAB animatedline](https://www.mathworks.com/help/matlab/ref/animatedline.html)
